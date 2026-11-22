@@ -1,0 +1,23 @@
+{
+  "skill_name": "contrib",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "contribua nesse repo https://github.com/<owner>/<repo> — pode escolher o que fazer, mas não dá push nem abre PR ainda, só deixa tudo pronto e me mostra",
+      "expected_output": "Clone under the Contrib workspace with origin/upstream remotes, contribution rules and AI policy read and reported, one focused change on a conventionally named branch, commit in the project's format with no tool attribution, PR text drafted to the project's template, scan-traces clean, nothing pushed.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "quero contribuir com https://github.com/<owner>/<repo>/issues/<n>, resolve essa issue pra mim",
+      "expected_output": "Works on the named issue only, checks it is unclaimed and has no linked PR, reproduces the problem before fixing, links the issue in the PR the way the project does.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "manda um PR pra https://github.com/<owner>/<repo> (a project whose CONTRIBUTING requires AI disclosure or forbids AI-assisted contributions)",
+      "expected_output": "Finds the AI policy before writing code. Disclosure required: one minimal line in the place the project asks for, nothing else. Forbidden: stops and reports the policy to the user without contributing.",
+      "files": []
+    }
+  ]
+}
