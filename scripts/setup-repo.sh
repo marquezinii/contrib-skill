@@ -3,7 +3,7 @@
 #
 #   setup-repo.sh <github-url | owner/repo> [--dry-run]
 #
-# Layout:  $CONTRIB_HOME/<owner>/<repo>      (default C:/Projetos/Contrib)
+# Layout:  $CONTRIB_HOME/<owner>/<repo>      (default C:/Projects/Contrib)
 # Remotes: origin   -> where you push (your fork, or the project itself if you
 #                      already have write access)
 #          upstream -> the project; fetch only, pushing is disabled
@@ -78,8 +78,8 @@ EOF
 
   local default_home base dest on_windows=0
   case "$(uname -s 2>/dev/null || echo unknown)" in
-    MINGW*|MSYS*|CYGWIN*) on_windows=1; default_home="C:/Projetos/Contrib" ;;
-    *) default_home="$HOME/Projetos/Contrib" ;;
+    MINGW*|MSYS*|CYGWIN*) on_windows=1; default_home="C:/Projects/Contrib" ;;
+    *) default_home="$HOME/Projects/Contrib" ;;
   esac
   base="${CONTRIB_HOME:-$default_home}"
   dest="$base/$owner/$repo"

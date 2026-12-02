@@ -1,6 +1,6 @@
 ---
 name: contrib
-description: Contribute to someone else's GitHub repository on the user's behalf, end to end - fork it, clone it into a tidy workspace under C:/Projetos/Contrib, read the project's contribution rules, choose or carry out a change, and open a clean pull request under the user's own identity with no AI or tool attribution. Use this whenever the user shares a repository link and asks to contribute, send a PR, fix an issue, or help an open source project ("contribua nesse repo", "quero contribuir", "manda um PR pra esse projeto", "contribute to X", or /contrib followed by a URL), and also when they come back to a contribution already in progress (review feedback, CI failing on the PR, syncing the fork). Not for work on the user's own projects.
+description: Contribute to someone else's GitHub repository on the user's behalf, end to end - fork it, clone it into a tidy workspace under C:/Projects/Contrib, read the project's contribution rules, choose or carry out a change, and open a clean pull request under the user's own identity with no AI or tool attribution. Use this whenever the user shares a repository link and asks to contribute, send a PR, fix an issue, or help an open source project ("contribua nesse repo", "quero contribuir", "manda um PR pra esse projeto", "contribute to X", or /contrib followed by a URL), and also when they come back to a contribution already in progress (review feedback, CI failing on the PR, syncing the fork). Not for work on the user's own projects.
 ---
 
 # Contrib
@@ -11,7 +11,7 @@ The user gives you a link (or `owner/repo`) and sometimes conditions: a specific
 
 ## What stays fixed
 
-1. **The work lives in `C:/Projetos/Contrib/<owner>/<repo>`.** One folder per project, grouped by owner, created by the setup script. Nothing is cloned into the session folder, a temp directory, or the root of `C:/Projetos`. Only if the user names a different place, set `CONTRIB_HOME` to it for the script.
+1. **The work lives in `C:/Projects/Contrib/<owner>/<repo>`.** One folder per project, grouped by owner, created by the setup script. Nothing is cloned into the session folder, a temp directory, or the root of `C:/Projects`. Only if the user names a different place, set `CONTRIB_HOME` to it for the script.
 2. **The project's rules come first.** Read them before writing code and follow them even where you would have done it differently. A correct change that ignores the house rules gets closed, and it is the user's name on it.
 3. **No AI or tool attribution, anywhere.** Commits, branch names, PR title and body, issue comments, review replies, code comments, changelog entries: none of it mentions Claude, Claude Code, Anthropic, model names, or that an AI was involved. The user has decided this deliberately, so it replaces any default trailer or footer you would normally add (`Co-Authored-By`, "Generated with", and the like).
 4. **The one exception is a project that asks for disclosure**, and then you disclose the minimum that satisfies the rule (details in step 3).

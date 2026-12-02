@@ -12,7 +12,7 @@ contribua nesse repo: https://github.com/owner/project — só correção de bug
 
 ## What it does
 
-1. **Sets up a tidy workspace.** Every project is cloned to `C:/Projetos/Contrib/<owner>/<repo>`, with `origin` pointing at your fork and `upstream` at the project (fetch-only). Running it again later reuses the same clone. Projects that are archived or closed to outside pull requests are caught here, before anything is forked.
+1. **Sets up a tidy workspace.** Every project is cloned to `C:/Projects/Contrib/<owner>/<repo>`, with `origin` pointing at your fork and `upstream` at the project (fetch-only). Running it again later reuses the same clone. Projects that are archived or closed to outside pull requests are caught here, before anything is forked.
 2. **Reads the rules first.** CONTRIBUTING, code of conduct, PR and issue templates, agent instruction files, CI workflows and the recent history, so the change follows the project's conventions rather than the agent's habits.
 3. **Chooses the contribution**, if you didn't name one: an unclaimed issue, a reproducible bug, a missing test, documentation that contradicts the code. One focused change per run, and nothing that reads as spam.
 4. **Does the work**, runs what CI runs, and commits in the project's own message format.
@@ -54,7 +54,7 @@ git clone https://github.com/marquezinii/contrib-skill ~/.claude/skills/contrib
 
 ## Configuration
 
-The workspace root defaults to `C:/Projetos/Contrib` on Windows and `~/Projetos/Contrib` elsewhere. Set `CONTRIB_HOME` to use another folder:
+The workspace root defaults to `C:/Projects/Contrib` on Windows and `~/Projects/Contrib` elsewhere. Set `CONTRIB_HOME` to use another folder:
 
 ```bash
 export CONTRIB_HOME="$HOME/code/contrib"
